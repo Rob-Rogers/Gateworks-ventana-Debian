@@ -21,13 +21,18 @@ Features the offical gateworks kernel latest for this series at the time this is
 https://github.com/Rob-Rogers/Gateworks-ventana-Debian/releases/tag/Debian13-Ventana-GateworksKernel
 
 
+
+
+
+
 4. Debian13-generic-kernel-ventana-5x00-SMALL-FLASH.bin
 Features a generic kernel.org kernel, not tainted by propriatry evil and stripped down to fit in the 256MB flash.
 JTAG version
 
-4.Debian13-generic-kernel-ventana-5x00-ROOTFS.tar.gz
+5.Debian13-generic-kernel-ventana-5x00-ROOTFS.tar.gz
 Features a generic kernel.org kernel, not tainted by propriatry evil and stripped down to fit in the 256MB flash.
  USB/SATA/MSATA/microSDcard build
+
 
 
 
